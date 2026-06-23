@@ -1,0 +1,23 @@
+spring:
+  datasource:
+    username: admin
+    password: 123four
+    url: jdbc:postgresql://localhost:5432/book
+    driver-class-name: org.postgresql.Driver
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      timeout: 120000
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+  application:
+    name: redis-demo
+
+  jackson:
+    mapper:
+      accept-case-insensitive-enums: true
